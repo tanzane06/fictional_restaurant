@@ -1,0 +1,160 @@
+
+body {
+  font-family: 'Montserrat', sans-serif; 
+  color: #222222; 
+  background-color: beige;          
+  margin: 0; 
+  padding: 0; 
+}
+
+.header{
+  padding: 20px 50px;
+}
+
+nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  left: 0;
+  right: 0;
+  width: 100%;
+  padding: 25px 9%;
+  background: burlywood;
+  z-index: 100;
+  animation: show-content 1.5s linear forwards;
+  animation-delay: 1.2s;
+}
+
+nav ul{
+  list-style-type: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+nav li{
+  list-style-type:  none;
+  margin-left: 30px;
+}
+
+nav a{
+  text-decoration: none;
+  color: rgb(34, 33, 32);
+}
+
+.hero{
+  text-align: center;
+  padding: 100px 20px
+}
+
+.hero h1{
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.hero p{
+  font-size: 20px;
+  margin-bottom: 30px;
+  color: #555555;
+}
+
+.cta-button{
+  background-color: #222222;
+  color: #ffffff;
+  padding: 15px 30px;
+  text-decoration: none;
+  border-radius: 50px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+  font-size: 14px;
+  color: #888888;
+}
+
+/*Menu Pages*/
+
+.menu-container{
+  margin: 0 auto;
+  max-width: 800px;
+  padding: 40px 20px;
+}
+
+.menu-category h2{
+  font-size: 28px;
+  border-bottom: 1px solid #dddddd;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+}
+
+.menu-category ul{
+  list-style-type: none;
+  padding: 0;
+}
+
+.menu-category li{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+
+.menu-items p{
+  margin: 5px 0 0 0;
+  color: #555555;
+}
+
+.price{
+  font-weight: bold;
+  font-size: 18px;
+  margin-left: 20px;
+}
+
+/*CONTACT PAGE*/
+.contact-container{
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.contact-container h1{
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-details{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.info-items h2{
+  font-size: 20px;
+  border-bottom: 1px solid #dddddd;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+}
+
+.info-items p{
+  line-height: 1.6;
+}
+
+.info-items a{
+  color: #333;
+  text-decoration: none;
+}
+
+.info-items a:hover{
+  text-decoration: underline;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 450px;
+  border: 0;
+  border-radius: 5px;
+}     
